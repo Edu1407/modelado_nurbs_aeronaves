@@ -28,8 +28,8 @@ Superficies creadas a partir de curvas trazadas sobre planos, principalmente con
 
 ![Embraer ERJ-145](erj145.png)
 
-## Boeing 737
+## Boeing E-7 Wedgetail
 
-![Boeing 737](boeing737.png)
+![Boeing E-7 Wedgetail](E-7.png)
 
 Los archivos originales (.3dm) no están incluidos; puedo mostrarlos en una entrevista.
