@@ -31,3 +31,5 @@ Superficies creadas a partir de curvas trazadas sobre planos, principalmente con
 ## Boeing 737
 
 ![Boeing 737](boeing737.png)
+
+Los archivos originales (.3dm) no están incluidos; puedo mostrarlos en una entrevista.
