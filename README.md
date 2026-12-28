@@ -32,4 +32,6 @@ Superficies creadas a partir de curvas trazadas sobre planos, principalmente con
 
 ![Boeing E-7 Wedgetail](E-7.png)
 
+![Boeing E-7 Wedgetail](E-7-W.png)
+
 Los archivos originales (.3dm) no están incluidos; puedo mostrarlos en una entrevista.
